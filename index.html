@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Análise de Dados com Inteligência Artificial</title>
+    <meta name="description" content="Transforme dados brutos em decisões precisas em tempo real. Plataforma de análise de dados potencializada por IA.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="logo-icon">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Nexus</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Recursos</a>
+                <a href="#how-it-works">Como Funciona</a>
+                <a href="#testimonials">Depoimentos</a>
+                <button class="btn btn-primary btn-sm open-modal-btn">Falar com Especialista</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Abrir menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="close-menu-btn" aria-label="Fechar menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <a href="#features" class="mobile-link">Recursos</a>
+            <a href="#how-it-works" class="mobile-link">Como Funciona</a>
+            <a href="#testimonials" class="mobile-link">Depoimentos</a>
+            <button class="btn btn-primary open-modal-btn w-full">Falar com Especialista</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal fade-up">
+                <div class="badge">Novo: Motor de Inferência v2.0</div>
+                <h1 class="hero-title">O Futuro da Análise de Dados Chegou</h1>
+                <p class="hero-subtitle">Transforme dados complexos em decisões de negócios imediatas. A Nexus processa milhões de pontos de dados com inteligência artificial para revelar o panorama completo do seu negócio.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary open-modal-btn">Começar Gratuitamente</button>
+                    <button class="btn btn-secondary"><a href="#how-it-works" style="color: inherit; text-decoration: none;">Ver como funciona</a></button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-label">Uptime Garantido</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">50ms</span>
+                        <span class="stat-label">Latência Média</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">+10k</span>
+                        <span class="stat-label">Empresas Ativas</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual reveal fade-left delay-1">
+                <div class="glass-panel dashboard-mockup">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="mockup-body">
+                        <!-- Simulated Chart -->
+                        <div class="chart-container">
+                            <svg viewBox="0 0 100 40" class="chart-line">
+                                <path fill="none" stroke="url(#gradient)" stroke-width="2" d="M0 30 Q 10 25 20 28 T 40 20 T 60 15 T 80 5 T 100 20" />
+                                <defs>
+                                    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#3b82f6" />
+                                        <stop offset="100%" stop-color="#8b5cf6" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="mockup-metrics">
+                            <div class="metric-card"></div>
+                            <div class="metric-card"></div>
+                            <div class="metric-card"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container section-container">
+            <div class="section-header reveal fade-up">
+                <h2 class="section-title">Construído para Escala e Velocidade</h2>
+                <p class="section-subtitle">Ferramentas de nível corporativo projetadas com a simplicidade que os desenvolvedores amam.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card glass-panel reveal fade-up delay-1">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Processamento Real-Time</h3>
+                    <p class="feature-desc">Ingestão de dados em streaming com latência ultrabaixa para dashboards sempre atualizados.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card glass-panel reveal fade-up delay-2">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Modelos Descentralizados</h3>
+                    <p class="feature-desc">Arquitetura baseada em microsserviços e edge computing garantindo disponibilidade global.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card glass-panel reveal fade-up delay-3">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Segurança Bancária</h3>
+                    <p class="feature-desc">Criptografia end-to-end, conformidade com GDPR e LGPD, autenticação SSO e muito mais.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card glass-panel reveal fade-up delay-4">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20V10"></path>
+                            <path d="M18 20V4"></path>
+                            <path d="M6 20v-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Visualização Flexível</h3>
+                    <p class="feature-desc">Dezenas de tipos de gráficos e dashboards interativos prontas para uso via API.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section bg-alternate">
+        <div class="container section-container">
+            <div class="section-header reveal fade-up">
+                <h2 class="section-title">Como Funciona</h2>
+                <p class="section-subtitle">Implemente do zero a produção em menos de uma tarde.</p>
+            </div>
+            
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <div class="step reveal fade-right delay-1">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Conecte Suas Fontes</h3>
+                        <p class="step-desc">Seja via SDK, webhook ou conexões prontas para Postgres, MongoDB e Stripe, enviar dados para a Nexus é seguro e assíncrono.</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="step reveal fade-right delay-2">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Transforme com IA</h3>
+                        <p class="step-desc">Nossa IA normaliza esquemas, correlaciona eventos dispersos e cria agregações em minutos em vez de dias escrevendo dbt.</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="step reveal fade-right delay-3">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Opere e Acione</h3>
+                        <p class="step-desc">Crie automações, alertas via Slack e extraia dashboards interativos instantaneamente. Tudo direto da nossa plataforma.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container section-container">
+            <div class="section-header reveal fade-up">
+                <h2 class="section-title">Amado por Times Inovadores</h2>
+                <p class="section-subtitle">Não acredite apenas em nossa palavra.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card glass-panel reveal scale-up delay-1">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Reduzimos nosso tempo de ETL de 4 horas para 12 segundos. A UI da Nexus é de longe a melhor do mercado de dados atualmente."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #10b981, #059669);">SC</div>
+                        <div class="author-info">
+                            <span class="author-name">Sofia Carvalho</span>
+                            <span class="author-role">CTO, Fintech Solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card glass-panel reveal scale-up delay-2">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"A integração de IA preditiva nos ajudou a detectar perdas por churn 3 semanas antes que os clientes efetivamente cancelassem. O ROI foi imediato."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">MB</div>
+                        <div class="author-info">
+                            <span class="author-name">Marcos Bernardes</span>
+                            <span class="author-role">Head de Growth, SaaSify</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card glass-panel reveal scale-up delay-3">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Abandonamos 4 ferramentas diferentes pra unificar tudo na Nexus. A simplicidade escondendo um motor tão robusto impressiona."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9);">LH</div>
+                        <div class="author-info">
+                            <span class="author-name">Letícia Hoffmann</span>
+                            <span class="author-role">Engenheira de Dados Senior</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="section">
+        <div class="container cta-container glass-panel reveal fade-up">
+            <div class="cta-content">
+                <h2 class="cta-title">Pronto para transformar seus dados?</h2>
+                <p class="cta-subtitle">Comece a construir com Nexus hoje. Cartão de crédito não necessário.</p>
+            </div>
+            <div class="cta-actions">
+                <button class="btn btn-primary open-modal-btn">Começar Gratuitamente</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Nexus</span>
+                </a>
+                <p class="footer-desc">Inteligência de dados que move sua empresa mais rápido, simplificando fluxos complexos.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Produtos</h4>
+                    <a href="#">Data Ingestion</a>
+                    <a href="#">Motor de Inferência</a>
+                    <a href="#">Analytics Engine</a>
+                    <a href="#">Preços</a>
+                </div>
+                <div class="link-group">
+                    <h4>Recursos</h4>
+                    <a href="#">Documentação</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Guias</a>
+                    <a href="#">Comunidade</a>
+                </div>
+                <div class="link-group">
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre Nós</a>
+                    <a href="#">Carreiras</a>
+                    <a href="#">Termos Legais</a>
+                    <a href="#">Privacidade</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Nexus Intelligence. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <dialog id="contact-modal" class="modal">
+        <div class="modal-box glass-panel">
+            <button class="modal-close" id="close-modal-btn" aria-label="Fechar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <h2 class="modal-title">Fale com um Especialista</h2>
+            <p class="modal-subtitle">Preencha os dados abaixo e entraremos em contato em até 1 hora.</p>
+            
+            <form id="contact-form" class="form">
+                <div class="form-group">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" name="name" placeholder="Ex: João da Silva">
+                    <span class="error-msg" id="name-error">Nome é obrigatório</span>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail Corporativo</label>
+                    <input type="email" id="email" name="email" placeholder="nome@suaempresa.com">
+                    <span class="error-msg" id="email-error">Insira um e-mail válido</span>
+                </div>
+                <div class="form-group">
+                    <label for="company">Empresa</label>
+                    <input type="text" id="company" name="company" placeholder="Sua Startup Ltda">
+                    <span class="error-msg" id="company-error">Empresa é obrigatória</span>
+                </div>
+                <button type="submit" class="btn btn-primary w-full" id="submit-btn">
+                    <span>Solicitar Contato</span>
+                </button>
+            </form>
+            
+            <div id="form-success" class="form-success hidden">
+                <div class="success-icon">✓</div>
+                <h3>Mensagem Enviada!</h3>
+                <p>Nossa equipe entrará em contato em breve usando o e-mail fornecido.</p>
+                <button class="btn btn-secondary w-full close-modal-success-btn">Fechar Fechar</button>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
